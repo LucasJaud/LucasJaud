@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 software engineer | Back-End Focused<br>🎓 Student of Systems for Internet at UNIESP<br>🚀 Passionate about technology, software development, and continuous learning
+💻 software engineer <br>🎓 Student of Systems for Internet at UNIESP<br>🚀 Passionate about technology, software development, and continuous learning
 
 
 ## 🌐 Socials:
@@ -12,7 +12,7 @@
 
 ![](https://github-readme-stats.shion.dev/api?username=LucasJaud&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false)
 
-![](https://streak-stats.demolab.com/?user=LucasJaud&theme=tokyonight&hide_border=false)
+<!-- ![](https://streak-stats.demolab.com/?user=LucasJaud&theme=tokyonight&hide_border=false) -->
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=LucasJaud&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
