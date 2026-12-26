@@ -10,7 +10,7 @@
 
 # 📊 GitHub Stats:
 
-![](https://github-readme-stats.shion.dev/api?username=LucasJaud&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false)
+<!-- ![](https://github-readme-stats.shion.dev/api?username=LucasJaud&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false) -->
 
 ![](https://streak-stats.demolab.com/?user=LucasJaud&theme=tokyonight&hide_border=false)
 
